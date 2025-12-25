@@ -1,0 +1,58 @@
+{
+    "premios": [
+        {
+            "id": 1,
+            "nombre": "Cubo",
+            "descripcion": "1 cubo",
+            "cantidad": 1
+        },
+        {
+            "id": 2,
+            "nombre": "Cotonetes",
+            "descripcion": "6 paquetes de cotonetes",
+            "cantidad": 6
+        },
+        {
+            "id": 3,
+            "nombre": "Peine",
+            "descripcion": "1 peine",
+            "cantidad": 1
+        },
+        {
+            "id": 4,
+            "nombre": "Espejo con base",
+            "descripcion": "1 espejo con base",
+            "cantidad": 1
+        },
+        {
+            "id": 5,
+            "nombre": "Tarro para frape",
+            "descripcion": "1 tarro para frape",
+            "cantidad": 1
+        },
+        {
+            "id": 6,
+            "nombre": "Juego de tequileros",
+            "descripcion": "1 juego de tequileros",
+            "cantidad": 1
+        },
+        {
+            "id": 7,
+            "nombre": "Termos",
+            "descripcion": "4 termos",
+            "cantidad": 4
+        },
+        {
+            "id": 8,
+            "nombre": "Sillas de soporte de celular",
+            "descripcion": "2 sillas de soporte de celular",
+            "cantidad": 2
+        },
+        {
+            "id": 9,
+            "nombre": "Soportes en forma de astronauta",
+            "descripcion": "5 soportes en forma de astronauta",
+            "cantidad": 5
+        }
+    ]
+}
